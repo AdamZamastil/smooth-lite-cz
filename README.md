@@ -18,6 +18,16 @@ For the first update check, if prompted, copy the URL of this repository, open S
 
 **Restore** returns to the Windows taskbar and disables Smooth startup.
 
+## Contributors & credits
+
+| Contributor | Role |
+| --- | --- |
+| <img src="https://github.com/AdamZamastil.png?size=64" width="28" alt="AdamZamastil avatar"> **[AdamZamastil](https://github.com/AdamZamastil)** | Maintainer of Smooth Lite CZ |
+| <img src="https://github.com/openai.png?size=64" width="28" alt="OpenAI logo"> **[ChatGPT (OpenAI)](https://chatgpt.com/)** | AI-assisted development, design and release preparation |
+| <img src="https://github.com/fursonek.png?size=64" width="28" alt="fursonek avatar"> **[fursonek](https://github.com/fursonek)** and contributors | Original Smooth project |
+
+ChatGPT is acknowledged as an AI development assistant, not a GitHub account or an official OpenAI endorsement of the project.
+
 ## License and source
 
 GPL-3.0-only. Original copyright notices are retained. The corresponding source for each release, including build instructions, is attached to the release as **Zdrojovy-kod.zip**. Use that archive for the application source. GitHub's automatic source archives only contain the files in this distribution repository.
