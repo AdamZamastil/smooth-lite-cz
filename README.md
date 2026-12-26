@@ -1,5 +1,9 @@
 # Smooth Lite CZ
 
+![Original Smooth banner](banner.webp)
+
+*Banner artwork: [fursonek and the original Smooth project](https://github.com/fursonek/smooth). This is not my artwork; it depicts the original Smooth project, not necessarily every feature of Smooth Lite CZ.*
+
 **This is an unofficial Czech version of [Smooth](https://github.com/fursonek/smooth), originally created by [fursonek](https://github.com/fursonek) and the Smooth contributors.** I maintain this Czech adaptation and do not claim authorship of the original project. This edition is independent of the upstream project.
 
 **[Download the latest release](https://github.com/AdamZamastil/smooth-lite-cz/releases/latest)**
