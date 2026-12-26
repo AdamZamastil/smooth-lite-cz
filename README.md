@@ -2,10 +2,6 @@
 
 **This is an unofficial Czech version of [Smooth](https://github.com/fursonek/smooth), originally created by [fursonek](https://github.com/fursonek) and the Smooth contributors.** I maintain this Czech adaptation and do not claim authorship of the original project. This edition is independent of the upstream project.
 
-![Smooth desktop bar — animated preview](Smooth-Bar-Preview.gif)
-
-[Watch the 12-second silent desktop bar demo](https://github.com/AdamZamastil/smooth-lite-cz/releases/download/v0.6.2/Smooth-Bar-Demo.mp4) · Illustrated preview of the floating islands, quick settings, focus timer and launcher.
-
 **[Download the latest release](https://github.com/AdamZamastil/smooth-lite-cz/releases/latest)**
 
 Based on Smooth 0.4.1, this edition adds Czech translations, a Windows control centre, a resource monitor and a separate update channel. The version numbers on this page refer to Smooth Lite CZ.
